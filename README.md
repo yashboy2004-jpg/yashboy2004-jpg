@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Ashish Kumar
 
-<!--
-**yashboy2004-jpg/yashboy2004-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 BCA Student  
+- 📊 Aspiring Data Analyst  
+- 💻 Learning SQL, Python & Power BI  
+- 📈 Building real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Socials
+- LinkedIn: (https://www.linkedin.com/in/ashish-kumar-3377a8287)
+- GitHub: (auto)
+
+---
+
+## 🛠 Tech Stack
+![Python](https://img.shields.io/badge/Python-blue)
+![SQL](https://img.shields.io/badge/SQL-orange)
+![Power BI](https://img.shields.io/badge/PowerBI-yellow)
+![Excel](https://img.shields.io/badge/Excel-green)---
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=yashboy2004-jpg&show_icons=true&theme=radical)
