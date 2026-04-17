@@ -9,10 +9,8 @@
 ---
 
 ## 🔗 Socials
-- LinkedIn: (https://www.linkedin.com/in/ashish-kumar-3377a8287)
-- GitHub: (auto)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashish%20Kumar-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-3377a8287)
 
----
 
 ## 🛠 Tech Stack
 ![Python](https://img.shields.io/badge/Python-blue)
